@@ -78,6 +78,6 @@ http://www.r-project.org/
 ### お問い合わせ
 質問は以下のメールアドレスまで。
 
-unix201602@nibb.ac.jp
+training16@nibb.ac.jp
 
 以上
