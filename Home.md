@@ -14,7 +14,7 @@
 
 ## 講義資料
 
-カラー版PDF（rawボタンでダウンロード）　正誤表分は修正済み
+カラー版PDF
 
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)
 * [次世代シーケンサー用解析コマンド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/2_NGS_2016gitc.pdf)
@@ -31,7 +31,7 @@
 
 ## UNIX 環境の構築に関する資料
 
-PDF（rawボタンでダウンロード）
+PDF
 
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_osx.pdf)
 * [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_windows.pdf)
