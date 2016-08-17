@@ -12,7 +12,7 @@
 
 [[宿題|homework]] (updated Aug, 2016)
 
-## 時間割
+## 日程
 
 [[時間割|program]] 
 
