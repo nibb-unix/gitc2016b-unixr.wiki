@@ -14,16 +14,7 @@
 
 ## 講義資料
 
-カラー版PDF
-
-* [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)
-* [次世代シーケンサー用解析コマンド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/2_NGS_2016gitc.pdf)
-* [R入門](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/3_R_2016gitc.pdf)
-* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/4_TEXT_2016gitc.pdf)
-* [シェルスクリプト](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/5_SHELL_2016gitc.pdf)
-* [生物情報解析システムの使い方](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/6_BIAS_2016gitc.pdf)
-* [演習問題](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/exercise.pdf)
-* [解答・解説](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/answer.pdf)
+近日公開
 
 ## 講義に使用したデータ
 
