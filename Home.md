@@ -16,10 +16,6 @@
 
 近日公開
 
-## 講義に使用したデータ
-
-* [data.tar.gz](http://cs.nibb.ac.jp/cproom/training/201602/data.tar.gz)
-
 ## UNIX 環境の構築に関する資料
 
 PDF
