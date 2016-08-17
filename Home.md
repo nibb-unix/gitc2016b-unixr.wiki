@@ -14,7 +14,7 @@
 
 ## 日程
 
-[[時間割|program]] 
+[[program|program]] 
 
 ## 講義資料
 
