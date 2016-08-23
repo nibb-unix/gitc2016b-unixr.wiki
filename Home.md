@@ -18,7 +18,7 @@
 
 ## 講義資料
 
-カラー版PDF（rawボタンでダウンロード）　正誤表分は修正済み
+カラー版PDF
 
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)
 * [R入門](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/2_R.pdf)
