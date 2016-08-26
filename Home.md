@@ -23,7 +23,7 @@
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)
 * [R入門](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/2_R.pdf)
 * [NGS基本データフォーマット](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/3_format.pdf)
-* [NGS基本ツール](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/4_NGScommands.pdf)
+* [NGS基本ツール](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/4_NGScommands.pdf)
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/5_text.pdf)
 * [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/6_bias4.pdf)
 * [演習問題](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/exercise.pdf)
