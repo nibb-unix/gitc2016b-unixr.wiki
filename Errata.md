@@ -9,4 +9,4 @@
     * 正　expr <- cancer[,5:10]
 * 演習問題　解答・解説　4ページ目　復習問題4　NGS基本ツール
     * 誤　samtools view eco_ex_sorted.bam chr:377-2799
-    * 正　samtools view eco_ex_sorted.bam chr:337-2799　（275リード）
+    * 正　samtools view eco_ex_sorted.bam chr:337-2799　（277リード）
